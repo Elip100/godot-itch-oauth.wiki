@@ -1,0 +1,1 @@
+To use the OAuth API, you will need to create an Itch.io OAuth application in your Itch.io user settings [here](https://itch.io/user/settings/oauth-apps). You can find more details on this in Itch.io's documentation. At the moment, this plugin does not utilize an Authorization callback URL, so you can set that field to anything and it won't matter.
