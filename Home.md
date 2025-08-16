@@ -1,1 +1,1 @@
-Welcome to the godot-itch-oauth wiki!
+See the documentation for instructions on how to use the plugin!
