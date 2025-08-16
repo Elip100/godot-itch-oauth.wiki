@@ -1,1 +1,1 @@
-See the documentation for instructions on how to use the plugin!
+See [the documentation](https://github.com/Elip100/godot-itch-oauth/wiki/Documentation) for instructions on how to use the plugin!
