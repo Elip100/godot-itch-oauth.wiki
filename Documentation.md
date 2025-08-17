@@ -3,7 +3,7 @@ All methods and properties provided by this plugin are accessible under the `Itc
 
 # User operations
 ## Login user
-You can use the `login_user(client_id)` method to prompt the user to login with their Itch.io account. The `client_id` must be a string containing the Client ID of your Itch.io OAuth application (more info [here](https://github.com/Elip100/godot-itch-oauth/wiki/OAuth-App-Requirements)). Once the user has completed the login process, the `user_logged_in` signal will be emitted and you can access the user's ItchUser object with `ItchAuth.current_user`.
+You can use the `login_user(client_id)` method to prompt the user to login with their Itch.io account. The `client_id` must be a string containing the Client ID of your Itch.io OAuth application (more info [here](https://github.com/Elip100/godot-itch-oauth/wiki/OAuth-App-Requirements)). Once the user has completed the login process, the `user_logged_in` signal will be emitted and you can access the user's ItchUser object with `ItchAuth.current_user`. If the login process fails for any reason other than the user clicking the cancel button, `login_failed` will be emitted and `current_user` will remain `null`.
 
 ## Logout user
 Using the `logout_user()` method will reset the `current_user` property to `null` and allow you to login another user.
